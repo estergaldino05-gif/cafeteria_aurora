@@ -1,0 +1,237 @@
+body{
+    margin:0;
+    padding: 0;
+    background-color:#6F4E37;
+}
+
+.header{
+    background-color: #F5EDE3;
+    padding: 20px 40px;
+    display: flex;
+}
+
+.menu{
+    display: flex;
+    gap: 50%;
+    margin: 0;
+    padding: 0;
+}
+
+.menu a{
+    color: #6F4E37;
+    text-decoration: none;
+    font-family:poppins;
+    font-size: larger;
+    transition: color 0.3s;
+}
+.menu a :hover{
+color: #201711;
+}
+.logo{
+    position: relative;
+}
+.text1{
+    display: flex;
+    gap: 30px;
+    position: absolute;
+    margin-left: 76%;
+    margin-top: 1%;
+    }
+.frase1{
+    display: flex;
+    gap: 10px;
+    font-family:'Potta one', cursive;
+    font-size: x-large;
+
+}
+.bege{
+    font-family:'Potta one', cursive;
+    font-size: x-large;
+    color: #F5EDE3;
+    
+}
+.marrom{
+    color: #271508;
+     position: relative;
+}
+.fav{
+    margin-left: 2%;
+}
+.desc{
+    color: #F5EDE3;
+    font-family: 'Poppins', cursive;
+   
+
+}
+
+.fav button{
+    color: #271508;
+background-color: #F5EDE3;
+border-radius: 5px;
+padding: 7px ;
+transition: background-color 0.3s;
+font-family: 'Poppins', cursive;
+}
+
+.fav button:hover{
+    background-color: #bea88e;
+    
+}
+
+.fav img{
+    position: absolute;
+    margin-left: 62%;
+    margin-top: 5%;
+    
+}
+
+.cat{
+    display: flex;
+    gap:20% ;
+    margin-left: 10%;
+    margin-top: 8%;
+    margin-bottom: 2%;
+   
+    
+
+}
+
+.cat-cards{
+    border-radius: 2%;
+    transition: transform 0.3s;
+    
+}
+
+.cat-cards:hover{
+    transform: scale(1.1);
+}
+.frase2{
+    display: flex;
+    gap: 10px;
+}
+.cardápio{
+    display: flex;
+    gap:20% ;
+    justify-content: center;
+    margin-top: 70px;
+    margin-left: 40px;
+}
+.card{
+    background-color: #F5EDE3;
+    width: 220px;
+    padding: 20px;
+    border-radius: 5%;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    transition: transform 0.3s;
+}
+
+.card:hover{
+    transform:scale(1.1) ;
+}
+
+.card img{
+    border-radius: 5%;
+    
+}
+.card h3{
+    color: #6F4E37;
+}
+
+.card p{
+    color: #918c86;
+    font-size: 14px;
+}
+.card span{
+    color: #271d15;
+    font-weight: bold;
+}
+
+.titulo{
+    font-family: 'Potta One', cursive;
+    color: #F5EDE3;
+    font-size: x-large;
+    margin-left: 40px;
+}
+
+
+.titulo{
+    margin-top: 50px;
+    position: relative;
+}
+
+.banner1{
+   position: absolute;
+    margin-left: 45%;
+    border-radius: 2%;
+    margin-top: 70px;
+   
+   
+    
+}
+
+.img1{
+    background-color: #F5EDE3;
+    width: 270px;
+    align-items: center;
+    padding: 20px;
+    border-radius: 5%;
+    
+    margin-top: 70px;
+    margin-left: 20px;
+}
+.img1 img{
+    border-radius:5% ;
+    
+    
+}
+.banner2{
+    display: flex;
+}
+
+.desc1{
+    color: #F5EDE3;
+    font-family: 'Poppins', cursive;
+    font-size: medium;
+    position: absolute;
+    margin-top: 10%;
+    margin-left: 26%;
+    
+
+}
+.banner3{
+    display: flex;
+}
+.cards2{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 30px;
+    margin-left: 20px;
+        
+}
+
+.card2{
+    background-color: #F5EDE3;
+    display: flex;
+    width:600px ;
+    border-radius: 2%;
+}
+.card2 p{
+    margin-left: 5px;
+    margin-top: 20px;
+    font-family: 'Poppins', regular;
+    font-size: 17px;
+    color:#6F4E37 ;
+}
+ .card2 h3{
+    font-family: 'Poppins', regular;
+    color:#6F4E37 ;
+    margin-left: 10px;
+ }
+
+ .banner3 img{
+    margin-left: 35%;
+    border-radius: 5%;
+    
+ }
